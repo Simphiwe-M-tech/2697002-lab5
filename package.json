@@ -1,0 +1,23 @@
+{
+  "name": "2697002-lab5",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Simphiwe-M-tech/2697002-lab5.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Simphiwe-M-tech/2697002-lab5/issues"
+  },
+  "homepage": "https://github.com/Simphiwe-M-tech/2697002-lab5#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "description": ""
+}
